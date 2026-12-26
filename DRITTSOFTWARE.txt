@@ -1,0 +1,26 @@
+Sprachausgabe der Bahnsteigansagen von STW Geo Map – Drittsoftware
+==================================================================
+
+Dieses Paket enthält ein eigenständiges Programm zur Sprachausgabe. STW Geo Map startet es als separaten
+Prozess und übergibt ihm nur den Ansagetext; es ist nicht Teil des Programms STW Geo Map.
+
+Piper 2023.11.14-2 (piper.exe, piper_phonemize.dll, espeak-ng.dll, espeak-ng-data, onnxruntime)
+  Piper: MIT-Lizenz – lizenzen/piper-LICENSE.txt – https://github.com/rhasspy/piper
+  piper-phonemize (Stand 2023-11-14, Commit fccd4f335aa68ac0b72600822f34d84363daa2bf): MIT – lizenzen/piper-phonemize-LICENSE.txt
+  espeak-ng (rhasspy-Fork, Stand 2023-09-13, Commit 0f65aa301e0d6bae5e172cc74197d32a6182200f):
+    GNU General Public License Version 3 – lizenzen/espeak-ng-COPYING.txt
+  onnxruntime 1.14.1: MIT – lizenzen/onnxruntime-LICENSE.txt
+  libtashkeel (libtashkeel_model.ort): MIT – lizenzen/libtashkeel-LICENSE.txt
+  Die Dateien sind unverändert aus dem offiziellen Release
+  https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_windows_amd64.zip
+
+Quellcode (GPL-3 § 6): Der vollständige Quellcode dieser Versionen liegt dem Release von STW Geo Map im Ordner
+"quellcode-drittsoftware" bei und ist außerdem hier abrufbar:
+  https://github.com/nkoepke/stw-geo-map-sprachausgabe/releases
+    piper-2023.11.14-2.zip         (https://github.com/rhasspy/piper)
+    piper-phonemize-fccd4f33.zip   (https://github.com/rhasspy/piper-phonemize)
+    espeak-ng-0f65aa30.zip         (https://github.com/rhasspy/espeak-ng)
+
+Stimme "Audio Book – German (DE) Medium" (de_DE-audio_book-medium) von domoskanonos
+  MIT-Lizenz – lizenzen/stimme-LIZENZ.txt – https://huggingface.co/domoskanonos/piper-tts-models-de
+  Grundlage: Thorsten-Voice/Piper (https://huggingface.co/Thorsten-Voice/Piper, MIT)
